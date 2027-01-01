@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T04:55:00.808553+00:00",
+  "updated_at": "2027-01-01T05:00:00.853590+00:00",
   "traders": {
     "kalshi_live": {
       "name": "Kalshi Live",
@@ -30006,7 +30006,7 @@
           "pnl": 6.0,
           "pnl_pct": 2.49,
           "opened_at": "2026-04-18T14:32:08.512364+00:00",
-          "hold_minutes": 370942.9,
+          "hold_minutes": 370947.9,
           "extra": {
             "direction": "short",
             "leverage": 3,
@@ -30023,7 +30023,7 @@
           "pnl": 1.88,
           "pnl_pct": 0.92,
           "opened_at": "2026-04-19T02:10:03.006855+00:00",
-          "hold_minutes": 370245.0,
+          "hold_minutes": 370250.0,
           "extra": {
             "direction": "short",
             "leverage": 3,
